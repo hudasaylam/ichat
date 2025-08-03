@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "390940721263",
+    "project_id": "ichat-f40b2",
+    "storage_bucket": "ichat-f40b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390940721263:android:442cbe5f519d085b25cd9a",
+        "android_client_info": {
+          "package_name": "com.saylam.ichat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEk4Udevx4q_9gxeJjNQ27uFwSBTqP3TU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
